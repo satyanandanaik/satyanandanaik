@@ -1,6 +1,6 @@
 # Hi, I'm Satyananda Naik 👋
 
-**.NET Developer** at [Easy Technologies Software](https://github.com/Easy-Technologies-Software) · India
+**.NET Full Stack Developer** at [Easy Technologies Software](https://github.com/Easy-Technologies-Software) · India
 
 I build backend services and web applications with C# and ASP.NET Core, with a focus on clean, maintainable architecture and secure authentication. Most of my work lives in private repositories: SaaS platforms, management systems and REST APIs.
 
